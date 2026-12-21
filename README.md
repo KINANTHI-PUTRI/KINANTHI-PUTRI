@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="www.linkedin.com/in/kinanthi-eka-putri-692922321"><img src="assets/btn-linkedin.svg" height="46" alt="LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/kinanthi-eka-putri-692922321/"><img src="assets/btn-linkedin.svg" height="46" alt="LinkedIn"/></a>
   <a href="mailto:kinanthiekaputri@gmail.com"><img src="assets/btn-email.svg" height="46" alt="Email"/></a>
 </p>
 
