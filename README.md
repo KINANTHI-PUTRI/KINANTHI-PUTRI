@@ -42,7 +42,7 @@
 | Project | Description | Tech |
 |---|---|---|
 | [**Nama Proyek Web**](https://github.com/KINANTHI-PUTRI/REPO) | Deskripsi singkat proyek frontend | React, Tailwind CSS |
-| [**CODELINES PROJECT - Codelines Website & Company Profile**](https://figma.com/Khttps://codelines.id/) | Studi kasus / redesign aplikasi | Figma |
+| [**CODELINES PROJECT - Codelines Website & Company Profile**](https://https://codelines.id/) | Studi kasus / redesign aplikasi | Figma |
 | [**Nama Proyek Software**](https://github.com/KINANTHI-PUTRI/REPO) | Deskripsi singkat proyek | Laravel, MySQL |
 
 <br/>
