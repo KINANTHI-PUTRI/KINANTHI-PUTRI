@@ -3,9 +3,8 @@
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/USERNAME-LINKEDIN"><img src="assets/btn-linkedin.svg" height="46" alt="LinkedIn"/></a>
-  <a href="mailto:EMAIL@KAMU.COM"><img src="assets/btn-email.svg" height="46" alt="Email"/></a>
-  <a href="https://behance.net/USERNAME"><img src="assets/btn-portfolio.svg" height="46" alt="Portfolio"/></a>
+  <a href="www.linkedin.com/in/kinanthi-eka-putri-692922321"><img src="assets/btn-linkedin.svg" height="46" alt="LinkedIn"/></a>
+  <a href="mailto:kinanthiekaputri@gmail.com"><img src="assets/btn-email.svg" height="46" alt="Email"/></a>
 </p>
 
 <img src="assets/sec-about.svg" width="100%" alt="About Me"/>
@@ -43,7 +42,7 @@
 | Project | Description | Tech |
 |---|---|---|
 | [**Nama Proyek Web**](https://github.com/KINANTHI-PUTRI/REPO) | Deskripsi singkat proyek frontend | React, Tailwind CSS |
-| [**Nama Desain UI/UX**](https://figma.com/LINK) | Studi kasus / redesign aplikasi | Figma |
+| [**CODELINES PROJECT - Codelines Website & Company Profile**](https://figma.com/Khttps://codelines.id/) | Studi kasus / redesign aplikasi | Figma |
 | [**Nama Proyek Software**](https://github.com/KINANTHI-PUTRI/REPO) | Deskripsi singkat proyek | Laravel, MySQL |
 
 <br/>
