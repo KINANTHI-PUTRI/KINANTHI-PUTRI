@@ -1,16 +1,66 @@
-## Hi there 👋
+<p align="center">
+  <img src="assets/header.svg" width="100%" alt="Kinanthi Eka Putri — Software Developer, UI/UX Designer, Frontend Developer"/>
+</p>
 
-<!--
-**KINANTHI-PUTRI/KINANTHI-PUTRI** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <a href="https://linkedin.com/in/USERNAME-LINKEDIN"><img src="assets/btn-linkedin.svg" height="46" alt="LinkedIn"/></a>
+  <a href="mailto:EMAIL@KAMU.COM"><img src="assets/btn-email.svg" height="46" alt="Email"/></a>
+  <a href="https://behance.net/USERNAME"><img src="assets/btn-portfolio.svg" height="46" alt="Portfolio"/></a>
+</p>
 
-Here are some ideas to get you started:
+<img src="assets/sec-about.svg" width="100%" alt="About Me"/>
+<img src="assets/about.svg" width="100%" alt="Profile and organizations"/>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<br/>
+
+<img src="assets/sec-stack.svg" width="100%" alt="Tech Stack"/>
+
+<p align="center"><b>🎨 UI/UX Design</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=figma,ps,ai&theme=dark" />
+</p>
+
+<p align="center"><b>⚡ Frontend Development</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap&theme=dark" />
+</p>
+
+<p align="center"><b>💻 Software Development & Tools</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,php,laravel,mysql,git,github,vscode&theme=dark" />
+</p>
+
+<br/>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/KINANTHI-PUTRI/KINANTHI-PUTRI/output/github-snake-dark.svg" width="100%" alt="contribution snake" />
+</p>
+
+<br/>
+
+<img src="assets/sec-projects.svg" width="100%" alt="Featured Projects"/>
+
+| Project | Description | Tech |
+|---|---|---|
+| [**Nama Proyek Web**](https://github.com/KINANTHI-PUTRI/REPO) | Deskripsi singkat proyek frontend | React, Tailwind CSS |
+| [**Nama Desain UI/UX**](https://figma.com/LINK) | Studi kasus / redesign aplikasi | Figma |
+| [**Nama Proyek Software**](https://github.com/KINANTHI-PUTRI/REPO) | Deskripsi singkat proyek | Laravel, MySQL |
+
+<br/>
+
+<img src="assets/sec-stats.svg" width="100%" alt="GitHub Stats"/>
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=KINANTHI-PUTRI&show_icons=true&include_all_commits=true&count_private=true&bg_color=135,0B0F14,0B1A5C&title_color=FFFFFF&icon_color=2F5BFF&text_color=FFFFFF&ring_color=2F5BFF&border_radius=14&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KINANTHI-PUTRI&layout=compact&bg_color=135,0B0F14,0B1A5C&title_color=FFFFFF&text_color=FFFFFF&border_radius=14&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=KINANTHI-PUTRI&background=135,0B0F14,0B1A5C&border_radius=14&hide_border=true&ring=2F5BFF&fire=D4F53C&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FFFFFF&sideLabels=FFFFFF&dates=B8C4FF&stroke=2F5BFF" />
+</p>
+
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=KINANTHI-PUTRI&bg_color=0B1A5C&color=FFFFFF&line=2F5BFF&point=D4F53C&area=true&area_color=2F5BFF&title_color=FFFFFF&radius=14&hide_border=true" />
+</p>
+
+<img src="assets/footer.svg" width="100%" alt="Thanks for visiting"/>
