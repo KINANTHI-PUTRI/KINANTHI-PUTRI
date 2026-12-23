@@ -41,8 +41,8 @@
 
 | Project | Description | Tech |
 |---|---|---|
-| [**Nama Proyek Web**](https://github.com/KINANTHI-PUTRI/REPO) | Deskripsi singkat proyek frontend | React, Tailwind CSS |
-| [**CODELINES PROJECT - Codelines Website & Company Profile**](https://codelines.id/) | Studi kasus / redesign aplikasi | Figma |
+| [**CODELINES PROJECT - Codelines Website & Company Profile**](https://codelines.id/) | Pembuatan Web untuk Pengenalan Organisasi Codelines | Figma |
+| [**Proyek Kriptografi - Konstruksi S-box 8-bit dengan Pendekatan Machine Learning (Supervised Learning dan Reinforcement Learning) serta Penerapannya pada Enkripsi Citra Menggunakan AES-128 Mode CBC**](https://sbox-kelompok6.streamlit.app) | Deskripsi singkat proyek frontend | Google Colab |
 | [**Nama Proyek Software**](https://github.com/KINANTHI-PUTRI/REPO) | Deskripsi singkat proyek | Laravel, MySQL |
 
 <br/>
