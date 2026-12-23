@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/kinanthi-eka-putri-692922321/"><img src="assets/btn-linkedin.svg" height="46" alt="LinkedIn"/></a>
-  <a href="mailto:kinanthiekaputri@gmail.com"><img src="assets/btn-email.svg" height="46" alt="Email"/></a>
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=kinanthiekaputri@gmail.com"><img src="assets/btn-email.svg" height="46" alt="Email"/></a>
 </p>
 
 <img src="assets/sec-about.svg" width="100%" alt="About Me"/>
