@@ -41,9 +41,12 @@
 
 | Project | Description | Tech |
 |---|---|---|
-| [**CODELINES PROJECT - Codelines Website & Company Profile**](https://codelines.id/) | Pembuatan Web untuk Pengenalan Organisasi Codelines | Figma |
-| [**Proyek Kriptografi**](https://sbox-kelompok6.streamlit.app) | Konstruksi S-box 8-bit dengan Pendekatan Machine Learning (Supervised Learning dan Reinforcement Learning) serta Penerapannya pada Enkripsi Citra Menggunakan AES-128 Mode CBC | Google Colab |
+| [**CODELINES PROJECT - Codelines Website & Company Profile**](https://codelines.id/) | Sebagai UI/UX Designer dalam Pembuatan Web untuk Pengenalan Organisasi Codelines | Figma |
 | [**Proyek Pemrograman Web**](https://github.com/AchmadFauzan1156/Project_SeduhPoint) | Mengelola data member dan transaksi poin (perolehan dan penukaran) di MySQL, termasuk logika level Silver/Gold. | VSCode, MySQL |
+| [**Proyek Kriptografi**](https://sbox-kelompok6.streamlit.app) | Konstruksi S-box 8-bit dengan Pendekatan Machine Learning (Supervised Learning dan Reinforcement Learning) serta Penerapannya pada Enkripsi Citra Menggunakan AES-128 Mode CBC | Google Colab |
+| [**Proyek BookShelf - Course Ruangguru**](https://github.com/kinanthiputrii/AI-Python---Batch-5) | Mempelajari Python, struktur data, dan model AI hingga final project | Python |
+
+https://github.com/kinanthiputrii/AI-Python---Batch-5
 
 <br/>
 
