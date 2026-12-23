@@ -42,8 +42,8 @@
 | Project | Description | Tech |
 |---|---|---|
 | [**CODELINES PROJECT - Codelines Website & Company Profile**](https://codelines.id/) | Pembuatan Web untuk Pengenalan Organisasi Codelines | Figma |
-| [**Proyek Kriptografi - Konstruksi S-box 8-bit dengan Pendekatan Machine Learning (Supervised Learning dan Reinforcement Learning) serta Penerapannya pada Enkripsi Citra Menggunakan AES-128 Mode CBC**](https://sbox-kelompok6.streamlit.app) | Deskripsi singkat proyek frontend | Google Colab |
-| [**Nama Proyek Software**](https://github.com/KINANTHI-PUTRI/REPO) | Deskripsi singkat proyek | Laravel, MySQL |
+| [**Proyek Kriptografi**](https://sbox-kelompok6.streamlit.app) | Konstruksi S-box 8-bit dengan Pendekatan Machine Learning (Supervised Learning dan Reinforcement Learning) serta Penerapannya pada Enkripsi Citra Menggunakan AES-128 Mode CBC | Google Colab |
+| [**Proyek Pemrograman Web**](https://github.com/AchmadFauzan1156/Project_SeduhPoint) | Mengelola data member dan transaksi poin (perolehan dan penukaran) di MySQL, termasuk logika level Silver/Gold. | VSCode, MySQL |
 
 <br/>
 
