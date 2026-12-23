@@ -46,8 +46,6 @@
 | [**Proyek Kriptografi**](https://sbox-kelompok6.streamlit.app) | Konstruksi S-box 8-bit dengan Pendekatan Machine Learning (Supervised Learning dan Reinforcement Learning) serta Penerapannya pada Enkripsi Citra Menggunakan AES-128 Mode CBC | Google Colab |
 | [**Proyek BookShelf - Course Ruangguru**](https://github.com/kinanthiputrii/AI-Python---Batch-5) | Mempelajari Python, struktur data, dan model AI hingga final project | Python |
 
-https://github.com/kinanthiputrii/AI-Python---Batch-5
-
 <br/>
 
 <img src="assets/sec-stats.svg" width="100%" alt="GitHub Stats"/>
